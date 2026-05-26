@@ -1,0 +1,15 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地记忆文件（绝不能传！）
+deepsec_history.json
+
+# 临时图片或系统文件
+*.png
+*.jpg
+.DS_Store
+
+# 虚拟环境
+venv/
+env/
