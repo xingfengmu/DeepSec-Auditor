@@ -20,7 +20,7 @@
 ### 2. 克隆项目与安装依赖
 
 ```bash
-git clone [https://github.com/你的用户名/DeepSec-Auditor.git](https://github.com/你的用户名/DeepSec-Auditor.git)
+git clone [https://github.com/Xingfengmu/DeepSec-Auditor.git](https://github.com/Xingfengmu/DeepSec-Auditor.git)
 cd DeepSec-Auditor
 pip install -r requirements.txt
 ```
